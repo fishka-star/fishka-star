@@ -1,7 +1,7 @@
 # fishka_star
 
 ## who am I?
-I'm developer with mental problems (I'M CRAZY!!!! BE AFRAID OF ME!!!!)
+I'm developer with some problems (like any other people)
 
 eh, being serious is not about me....
 
